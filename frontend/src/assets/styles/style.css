@@ -1,0 +1,127 @@
+:root {
+    --head-color: #252a34;
+    --main-font-color: #eaeaea;
+    --bg-color: #494755;
+    --offers-color: #6e863b;
+    --all-buttons-color: #ff2e63;
+    --black: rgb(0, 0, 0);
+    --offers-bg: rgba(208, 199, 199, 0.533);
+    --navigation-bg: rgba(177, 177, 177, 0.319);
+    --hover-nav-bg: rgba(99, 98, 98, 0.319);
+    --cart-color: rgb(194, 192, 181);
+    --disabled-bg: rgb(164, 157, 157);
+}
+
+@font-face {
+    font-family: 'AlegreyaSans';
+    src: url('../fonts/AlegreyaSansSC-Medium.ttf'), url('../fonts/AlegreyaSansSC-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MidpointPro';
+    src: url('../fonts/Mint\ Type\ -\ Midpoint\ Pro\ Oblique.otf'), url('../fonts/Mint\ Type\ -\ Midpoint\ Pro\ Regular.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--main-font-color);
+}
+
+#unity-container {
+    position: absolute
+}
+
+#unity-container.unity-mobile {
+    position: fixed;
+    width: 100%;
+    height: 100%
+}
+
+#unity-canvas {
+    background: #231F20
+}
+
+.unity-mobile #unity-canvas {
+    width: 100%;
+    height: 100%
+}
+
+#unity-loading-bar {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: none
+}
+
+#unity-logo {
+    width: 154px;
+    height: 130px;
+    background: url('../images/unity-logo-dark.png') no-repeat center
+}
+
+#unity-progress-bar-empty {
+    width: 141px;
+    height: 18px;
+    margin-top: 10px;
+    margin-left: 6.5px;
+    background: url('../images/progress-bar-empty-dark.png') no-repeat center
+}
+
+#unity-progress-bar-full {
+    width: 0%;
+    height: 18px;
+    margin-top: 10px;
+    background: url('../images/progress-bar-full-dark.png') no-repeat center
+}
+
+#unity-footer {
+    position: relative
+}
+
+.unity-mobile #unity-footer {
+    display: none
+}
+
+#unity-webgl-logo {
+    float: left;
+    width: 204px;
+    height: 38px;
+    background: url('../images/webgl-logo.png') no-repeat center
+}
+
+#unity-build-title {
+    float: right;
+    margin-right: 10px;
+    line-height: 38px;
+    font-family: arial;
+    font-size: 18px
+}
+
+#unity-fullscreen-button {
+    cursor: pointer;
+    float: right;
+    width: 38px;
+    height: 38px;
+    background: url('../images/fullscreen-button.png') no-repeat center
+}
+
+#unity-warning {
+    position: absolute;
+    left: 50%;
+    top: 5%;
+    transform: translate(-50%);
+    background: white;
+    padding: 10px;
+    display: none
+}
